@@ -24663,7 +24663,399 @@
       "transliteration": "Biâyim in ro tu ye temâs kutâh hal konim.",
       "category": "Phone Calls & Messages",
       "generated_at": "2026-11-28T20:45:35.457845"
+    },
+    {
+      "english": "Build momentum with tiny repeatable steps.",
+      "persian": "با قدم‌های کوچک و قابل تکرار حرکت بساز.",
+      "transliteration": "Ba qadam-ha-ye kochak va qabel takrar harkat saaz.",
+      "category": "Success",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Keep promises, even to yourself.",
+      "persian": "به قولت پایبند بمان، حتی به خودت.",
+      "transliteration": "Be gholet paiband bمان, hatti be khodet.",
+      "category": "Success",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Choose progress over perfection today.",
+      "persian": "امروز پیشرفت را انتخاب کن، نه کمال را.",
+      "transliteration": "Emruz pishraft ra entekhab kon, na kamal ra.",
+      "category": "Success",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Make space for rest, it works.",
+      "persian": "برای استراحت جا باز کن، خودش کمک می‌کند.",
+      "transliteration": "Baraye esteraahat ja baz kon, khodash komak mikonad.",
+      "category": "Success",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Say what you need, clearly.",
+      "persian": "نیازت را واضح بگو.",
+      "transliteration": "Niyazet ra vaazeh bogu.",
+      "category": "Success",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Follow through, then you trust yourself.",
+      "persian": "پیگیری کن، بعد به خودت اعتماد می‌کنی.",
+      "transliteration": "Paygiri kon, bad be khodet etemad mikoni.",
+      "category": "Success",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Turn feedback into your next upgrade.",
+      "persian": "بازخورد را تبدیل به ارتقای بعدی کن.",
+      "transliteration": "Bazkhorad ra tabdil be erteqay baadi kon.",
+      "category": "Success",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I forgive, and I breathe again.",
+      "persian": "می بخشم، و دوباره نفس می کشم.",
+      "transliteration": "mi bAkhsham, va DOBaare nafas mi kesham",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I let compassion lead my next step.",
+      "persian": "می گذارم شفقت، قدم بعدی ام را هدایت کند.",
+      "transliteration": "mi guzaaram shefqat, qadam baAadi am ra hedayat konad",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I stop rehearsing that conversation in my head.",
+      "persian": "دیگه اون حرف ها رو توی ذهنم تکرار نمی کنم.",
+      "transliteration": "diGArh اون harf ha ro tuye zehn am takrAr nemi konam",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I’m not excusing it, I’m choosing calm.",
+      "persian": "دارم توجیه نمی کنم، فقط آرامش را انتخاب می کنم.",
+      "transliteration": "dAram tojih nemi konam, fAqat ArAmesh ra entekhab mi konam",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I forgive for my future self.",
+      "persian": "برای خودم در آینده می بخشم.",
+      "transliteration": "barAye khodam dar Aayande mi bAkhsham",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I speak to them with gentleness.",
+      "persian": "با مهربانی باهاشون حرف می زنم.",
+      "transliteration": "ba mehrubAni ba hA shun harf mi zanam",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I release the old story from today.",
+      "persian": "داستان قدیمی را از امروز رها می کنم.",
+      "transliteration": "dAstAn qadimi ra az emruz rها mi konam",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I feel, then I choose action.",
+      "persian": "من احساس می کنم، بعد عمل را انتخاب می کنم.",
+      "transliteration": "Man EHSAS mi konam, bad EML ra entekhab mi konam.",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I notice where my mind wanders.",
+      "persian": "می فهمم کجا ذهنم پر می کشد.",
+      "transliteration": "Mi fahmam koja zehnam par mikeshed.",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Soft eyes, soft face, now.",
+      "persian": "چشم ها نرم، صورت هم نرم، همین حالا.",
+      "transliteration": "Cheshm ha narm, surat ham narm, hamin hala.",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I can come back without fixing.",
+      "persian": "می توانم برگردم، بدون اینکه چیزی را درست کنم.",
+      "transliteration": "Mيتوانam bargardam, ودون e inke chizi ra dorost konam.",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Let it be loud, not obeyed.",
+      "persian": "بگذار بلند باشد، ولی از آن اطاعت نمی کنم.",
+      "transliteration": "Begūzar baland bashad, vali az an Ebat nemikonam.",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I practice kindness during discomfort.",
+      "persian": "در لحظه های ناخوشایند، مهربانی تمرین می کنم.",
+      "transliteration": "Dar lahze ha-ye na-khushayand, mehrabani tamrin mi konam.",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I ground myself with five things.",
+      "persian": "خودم را با پنج چیز به زمین می آورم.",
+      "transliteration": "Khودam ra ba panj chiz be zamin mi avaram.",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "We exchange coins on spring day.",
+      "persian": "در روز بهار سکه رد و بدل می‌کنیم.",
+      "transliteration": "dar ruz-e bahar sekke rad o bedal mikonim.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "People wear traditional clothes for festivals.",
+      "persian": "مردم برای جشن‌ها لباس‌های سنتی می‌پوشند.",
+      "transliteration": "mardom baraye jashnha labas haye soneyti pushidand.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "We set a mirror for good luck.",
+      "persian": "برای بخت خوب آینه می‌گذاریم.",
+      "transliteration": "baraye bakht-e khOub ayene migzarim.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "At visits, we bring a small flower.",
+      "persian": "وقتی مهمان می‌آییم، یک شاخه گل کوچک می‌بریم.",
+      "transliteration": "vaghti mehmAn miayim, yek shaخه gol-e koochak mibarim.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "We say hello, then offer tea right away.",
+      "persian": "سلام می‌کنیم، بعد هم بلافاصله چای تعارف می‌کنیم.",
+      "transliteration": "salam mikonim, bad ham balafasele chay taarof mikonim.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "On the first call, we ask how you are.",
+      "persian": "در اولین تماس، حال و احوال می‌پرسیم.",
+      "transliteration": "dar avalin tamAs, hAl o ahvAl miporsim.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "We bless elders with a polite handshake.",
+      "persian": "به بزرگ‌ترها با احترام دست می‌دهیم و سلام می‌کنیم.",
+      "transliteration": "be bozorgtarha ba ehtEram dast midahim o salam mikonim.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Today, talk to yourself like a friend.",
+      "persian": "امروز، با خودت مثل یک دوست حرف بزن.",
+      "transliteration": "emruz, ba khodet mesle yek dost harf bezan.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Name the problem, then soften it.",
+      "persian": "مشکل را اسم ببر، بعد نرمش بده.",
+      "transliteration": "moshkel ra esm bebar, bad narmesh bedeh.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Kind words cost nothing, do them.",
+      "persian": "حرف مهربانانه هیچ هزینه‌ای ندارد، انجامش بده.",
+      "transliteration": "harfe mehrubonane hich hazinei nadarad, anjamash bedeh.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Let your boundaries protect your peace.",
+      "persian": "بگذار مرزها آرامشت را محافظت کنند.",
+      "transliteration": "bagoz marzha arameshet ra hefazat konand.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Open the window, let fresh air in.",
+      "persian": "پنجره را باز کن، هوای تازه وارد شود.",
+      "transliteration": "panjere ra baz kon, hvaye taze vared shavad.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Do one brave thing, small but real.",
+      "persian": "یک کار شجاعانه انجام بده، کوچک اما واقعی.",
+      "transliteration": "yek kar shojaaane anjam bedeh, kochik ama vaghei.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "When doubt hits, ask for evidence.",
+      "persian": "وقتی شک می‌آید، مدرک بخواه.",
+      "transliteration": "vaghti shek miayad, modarek bokhahe.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I follow one spark, right now.",
+      "persian": "یک جرقه را همین الان دنبال می‌کنم.",
+      "transliteration": "yek jerqe ra hamin alan delbal mikonam",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I write freely, no fixing allowed.",
+      "persian": "آزادانه می‌نویسم، بدون اینکه درستش کنم.",
+      "transliteration": "azadane minevisam, bedun ekeinke dorostesh konam",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I collect ideas like postcards.",
+      "persian": "ایده‌ها را مثل کارت‌پستال جمع می‌کنم.",
+      "transliteration": "ideha ra misle karto postal jam mikonam",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I take a break, then return curious.",
+      "persian": "کمی مکث می‌کنم، بعد با کنجکاوی برمی‌گردم.",
+      "transliteration": "kamì makes mikonam, bad ba konjkaavi barmigardam",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I let music open my mind.",
+      "persian": "می‌گذارم موسیقی ذهنم را باز کند.",
+      "transliteration": "miguzaram mosighi zihnam ra baz kone",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I notice beauty, and it lifts me.",
+      "persian": "زیبایی را می‌بینم، و بالا می‌بردم.",
+      "transliteration": "zibayi ra mibinam, va bala mibarad",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "One page, one idea, that’s enough.",
+      "persian": "یک صفحه، یک ایده، همین کافی است.",
+      "transliteration": "yek safhe, yek ide, hamin kafi ast",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Joy is a choice I make",
+      "persian": "شادی انتخابی است که انجامش می دهم",
+      "transliteration": "SHA-di en-te-ḵā-bi ast ke an-jāmash mi DAHAM",
+      "category": "Joy",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I caught myself smiling again",
+      "persian": "خودم را دیدم که دوباره می خندم",
+      "transliteration": "Xo-dem rā di- dim ke do-ba-ra mi XAN-dam",
+      "category": "Joy",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Tonight feels bright, in my bones",
+      "persian": "امشب توی استخوانم روشن است",
+      "transliteration": "em-shab tu-ye es-ḵo-ṇam ro-shan ast",
+      "category": "Joy",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "That compliment landed like sunshine",
+      "persian": "آن تعریف مثل آفتاب نشست",
+      "transliteration": "ān taY-riF ma-ṯel āf-tab NES-shast",
+      "category": "Joy",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I’m savoring this calm joy",
+      "persian": "دارم این شادیِ آرام را مزه مزه می کنم",
+      "transliteration": "dā-rām in SHA-di-ye ā-rām rā ma-za ma-za mi kon-am",
+      "category": "Joy",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "My worries took a back seat",
+      "persian": "نگرانی هام عقب رفتند",
+      "transliteration": "ne-ga-ra-ni-hā-em a-ʕo-b ro-f-tanD",
+      "category": "Joy",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I feel lucky, and it shows",
+      "persian": "احساس خوش شانسی دارم، و معلوم است",
+      "transliteration": "eH-sās-e xosh-ʃān-si dāram, va maʕ-lu-m ast",
+      "category": "Joy",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Hi, how’s your day going?",
+      "persian": "سلام، حالت چطور است؟",
+      "transliteration": "SALAAM, haalet CHETOR ast?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Nice meeting you, where are you from?",
+      "persian": "خوشحالم آشنا شدم، اهل کجایی؟",
+      "transliteration": "KHOOSHHAALAM AShnaa shodam, ahlE KOJAAee?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "How do you usually greet people here?",
+      "persian": "اینجا معمولاً چطور احوالپرسی می‌کنید؟",
+      "transliteration": "INjaa mo'ammolan CHETOR EHOALperesi mikonid?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Would you like some tea or water?",
+      "persian": "چای یا آب دوست داری؟",
+      "transliteration": "Chay ya AAB dust dâri?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "I’m glad you came to say hello.",
+      "persian": "خوشحال شدم که آمدی سلام کنی.",
+      "transliteration": "KHOOSHhaal shodam ke aamadi SALAM koni.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Did you meet anyone interesting yet?",
+      "persian": "تا حالا با آدم‌های جالب آشنا شدی؟",
+      "transliteration": "taa haalA ba aadam-haay JAALeb aashnaa shodi?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T21:10:34.734237"
+    },
+    {
+      "english": "Where do you work, if you don’t mind?",
+      "persian": "اگر اشکالی نداره، کجا کار می‌کنی؟",
+      "transliteration": "agar Eshkaali nadâre, kja kaar mikoni?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-29T21:10:34.734237"
     }
   ],
-  "last_updated": "2026-11-28T20:45:35.457845"
+  "last_updated": "2026-11-29T21:10:34.734237"
 }
