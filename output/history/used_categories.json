@@ -675,7 +675,39 @@
     {
       "category": "Meeting People & Greetings",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-29T21:10:34.752925"
+  "last_updated": "2026-12-01T03:34:26.053490"
 }
