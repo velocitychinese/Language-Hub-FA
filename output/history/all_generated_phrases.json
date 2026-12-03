@@ -25839,7 +25839,399 @@
       "transliteration": "mI xAhadem reZm kAr t rA avaz konam",
       "category": "Banking & Money",
       "generated_at": "2026-12-02T11:36:00.815268"
+    },
+    {
+      "english": "I’ll say what I really need.",
+      "persian": "می‌گم واقعاً چی می‌خوام.",
+      "transliteration": "Mi-gam VAqe’an CHi mi-khaam.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I can be brave and still pause.",
+      "persian": "می‌تونم شجاع باشم، ولی یه لحظه مکث کنم.",
+      "transliteration": "Mi-tunam shoja’ basham, vali ye lahze makth konam.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I’ll stand my ground, respectfully.",
+      "persian": "مودبانه محکم می‌ایستم.",
+      "transliteration": "ModebAne mahkam mi- aestam.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I’ll leave the argument, calmly.",
+      "persian": "می‌رم از بحث بیرون، با آرامش.",
+      "transliteration": "Mi-ram az bahs biroon, ba Aرامش.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Even if I’m shaky, I’ll try.",
+      "persian": "حتی اگه دست و دلم بلرزه، تلاش می‌کنم.",
+      "transliteration": "Hatta age dast o delam balezze, talash mi-konam.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I won’t stay silent when it matters.",
+      "persian": "وقتی مهمه، ساکت نمی‌مونم.",
+      "transliteration": "Vaqti mohem-e, saat nekhoomam.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I’ll own my mistakes, quickly.",
+      "persian": "زود اشتباهم رو قبول می‌کنم.",
+      "transliteration": "Zood eshtebahem ro ghabool mi-konam.",
+      "category": "Courage",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Where is the airport bus stop?",
+      "persian": "اتوبوس فرودگاه کجاست؟",
+      "transliteration": "ato bus feroDgah kaajast?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "How do I reach downtown?",
+      "persian": "چطور می تونم برم مرکز شهر؟",
+      "transliteration": "cho tor mi toE nAM bARAM markaz shahr?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Is there a currency exchange here?",
+      "persian": "اینجا صرافی هست؟",
+      "transliteration": "inja sARafi hast?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Can I upgrade my ticket today?",
+      "persian": "می تونم همین امروز بلیت را ارتقا بدم؟",
+      "transliteration": "mi toOnam hamin emROoz billet ra erteqA bedam?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I want an aisle seat, please.",
+      "persian": "لطفا صندلی راهرو می خوام.",
+      "transliteration": "lotfan sendali rA hro mi xohAm.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "My flight is boarding, right now?",
+      "persian": "الان پرواز من داره سوارگیری می شه؟",
+      "transliteration": "Alan parvaz-e man dAre savA rgae ri mi she?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "What time does my gate close?",
+      "persian": "گیت پرواز من کی بسته می شه؟",
+      "transliteration": "geet parvAz-e man ki baste mi she?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I can do it, even unsure",
+      "persian": "می‌تونم انجامش بدم، حتی اگر مطمئن نیستم",
+      "transliteration": "mi-tunam anjamesh bedam, hAta age momtEn nIstam",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I choose confidence over fear, today",
+      "persian": "امروز ترس را کنار می‌گذارم، و اعتماد دارم",
+      "transliteration": "emruz tars ro kenar mi-gozarim, va etemad dArim",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "My boundaries protect my peace",
+      "persian": "مرزهایم آرامشم را محافظت می‌کنند",
+      "transliteration": "marzhAhAm ArAmesham ro mohefEz mi-konand",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I speak with respect, not apology",
+      "persian": "با احترام حرف می‌زنم، نه با عذرخواهی",
+      "transliteration": "ba ehtErAm harf mi-zanam, na ba azr-khAhI",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I handle awkward moments with grace",
+      "persian": "لحظه‌های سخت را با آرامش رد می‌کنم",
+      "transliteration": "lahze-hA-ye sakht ro ba ArAmish rad mi-konam",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I don’t need to be perfect",
+      "persian": "لازم نیست کامل باشم، همین هم کافیه",
+      "transliteration": "lAzem nIst kAmel basham, hamin ham kAfiye",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I trust myself to recover fast",
+      "persian": "به خودم اعتماد دارم که سریع برمی‌گردم",
+      "transliteration": "be khodam etemad dAram ke sarI baz-mi-gardam",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Too many fires, I slow down.",
+      "persian": "وقتی چندتا آتش هست، آروم می‌کنم.",
+      "transliteration": "vaghti chandta atesh hast, AROOM mikonam.",
+      "category": "Balance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I match effort with recovery.",
+      "persian": "تالاشم را با ریکاوری هماهنگ می‌کنم.",
+      "transliteration": "talaasham ra ba rikaavari HAMAHANG mikonam.",
+      "category": "Balance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Mindful minutes, not endless grind.",
+      "persian": "دقایقِ آگاهانه، نه تلاشِ بی‌پایان.",
+      "transliteration": "daqayeqe aGAHANEH, na talashe bi-payan.",
+      "category": "Balance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I leave space for good surprises.",
+      "persian": "جای خالی می‌گذارم برای اتفاق‌های خوب.",
+      "transliteration": "jaye khaali migzarim baraye etefaghaye khoob.",
+      "category": "Balance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "My limits help, not hurt.",
+      "persian": "مرزهایم کمک می‌کنند، نه آسیب.",
+      "transliteration": "marzhahaim komak mikonand, na aesheb.",
+      "category": "Balance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I sip water, then keep going.",
+      "persian": "یک جرعه آب می‌خورم، بعد ادامه می‌دم.",
+      "transliteration": "yek jer'eh ab mikhooram, ba'd edame midam.",
+      "category": "Balance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Balance is a daily practice.",
+      "persian": "تعادل یعنی یک تمرینِ روزانه.",
+      "transliteration": "te'adaal ya'ni yek TAMRIN-e rozaneh.",
+      "category": "Balance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I thank the universe, quietly",
+      "persian": "از دنیا آرام و بی صدا تشکر می‌کنم",
+      "transliteration": "az dunya ā rām va bi sĕdā tashakkor mikonam",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Joy grows when I limit doomscrolling",
+      "persian": "وقتی اسکرولِ خبرهای بد را کم می‌کنم، شادی بیشتر می‌شود",
+      "transliteration": "vaghti ascroll e khabarhaye bad ro kam mikonam, shādi bishtar mishavad",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I forgive myself, then move on",
+      "persian": "خودم را می‌بخشم، بعد ادامه می‌دهم",
+      "transliteration": "khodam ro mibakhsham, bad edāme midaham",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "A kind text can change my day",
+      "persian": "یک پیام مهربان می‌تواند روزم را عوض کند",
+      "transliteration": "yek pəyām mehrubān mitavanad ruzam ro avaz konad",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I choose one small adventure today",
+      "persian": "امروز یک ماجراجویی کوچک انتخاب می‌کنم",
+      "transliteration": "emruz yek mājārājuyi koochak entekhāb mikonam",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I let music carry me softly",
+      "persian": "می‌گذارم موسیقی آرامم کند",
+      "transliteration": "migozāram moseghi ā rāmam konad",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "When I walk, my worries loosen",
+      "persian": "وقتی راه می‌روم، نگرانی‌هایم شُل می‌شوند",
+      "transliteration": "vaghti rāh miravam, negārāni-hā yām shul mishavand",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Is there a price match policy?",
+      "persian": "آیا قیمت را با جای دیگر می‌سنجید و تطبیق می‌دهید؟",
+      "transliteration": "Aya qeymat ra ba jay degar misanjid va tatbiq midahid?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Can I pay in installments?",
+      "persian": "می‌شود قسطی پرداخت کنم؟",
+      "transliteration": "Mishavad ghَstI pardakht konam?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "What’s the total after discounts?",
+      "persian": "بعد از تخفیف، جمعش چقدر می‌شود؟",
+      "transliteration": "Bad az takhfif, jameash chqadar mishe?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Is there a warranty included?",
+      "persian": "گارانتی هم دارد؟",
+      "transliteration": "GAranti ham darad?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Does this come with a box?",
+      "persian": "این همراه جعبه است؟",
+      "transliteration": "In hamrahe jabe ast?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Can you check if it’s sealed?",
+      "persian": "می‌توانید بررسی کنید بسته‌بندی‌اش کامل است؟",
+      "transliteration": "Mitavanid barresi konid bastabandiash kamel ast?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Are there any coupons today?",
+      "persian": "امروز کوپن دارید؟",
+      "transliteration": "Emruz kupon darid?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I stay patient with the process.",
+      "persian": "من با روندش صبور می‌مانم.",
+      "transliteration": "man ba RAVANDESH saboor mi-MOONAM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Today I don’t negotiate with quitting.",
+      "persian": "امروز با کنار کشیدن مذاکره نمی‌کنم.",
+      "transliteration": "emrooz ba kANAAR kasheedan MOZAAKERE nemi-KONAM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I can handle this moment, calmly.",
+      "persian": "این لحظه را می‌کشم جلو، آروم.",
+      "transliteration": "in LAHZE ra mi-KASHAM JALO, AAROOM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I train my brain to continue.",
+      "persian": "من مغزم را آموزش می‌دهم ادامه بده.",
+      "transliteration": "man MAGHZAM ra AAMOOZESH mi-DEHAM edaame bede.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I reset, then I restart again.",
+      "persian": "برمی‌گردم از نو، دوباره شروع می‌کنم.",
+      "transliteration": "bar-mi-GARDAM az NOU, DOBARE SHORO Dar mi-KONAM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I keep showing up, even late.",
+      "persian": "حتی اگر دیر شود، باز هم می‌آیم.",
+      "transliteration": "hat-i agar DEIR shavad, baz ham mi-AAYAM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I do it scared, not stopped.",
+      "persian": "با ترس هم انجام می‌دهم، نه با توقف.",
+      "transliteration": "ba TARAS ham anJAAM mi-DEHAM, na ba TAVOQOF.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Can I try the honey cake?",
+      "persian": "می‌شود کیک عسل را امتحان کنم؟",
+      "transliteration": "miyeshod KIK ESEL ra E MTEHAn konam?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Do you have vegan options today?",
+      "persian": "امروز گزینه‌های گیاهی دارید؟",
+      "transliteration": "emruz GO NZE hayE GAHi dari d?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "What’s the wait time for fresh bread?",
+      "persian": "نان تازه چند دقیقه دیگر آماده می‌شود؟",
+      "transliteration": "NAN E TAZE chend DEQeeqe dige Armeye mishe?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Can I get a refill of coffee?",
+      "persian": "می‌توانم یک بار دیگر قهوه بردارم؟",
+      "transliteration": "mitor m yek BAR DE-GAR GHOH E B DARam?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Do you sell butter rolls, warm?",
+      "persian": "رول کره‌ای گرم دارید؟",
+      "transliteration": "ROL GEREh-i GARM dari d?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "I want it less sweet, please.",
+      "persian": "لطفا کمترش شیرینش کنید.",
+      "transliteration": "lotfan KOM-tar sh SHIRINesh konid.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T15:37:52.847688"
+    },
+    {
+      "english": "Is the bread made here today?",
+      "persian": "این نان امروز همین‌جا پخته شده؟",
+      "transliteration": "in NAN em ruz haminja poKHTE shode?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T15:37:52.847688"
     }
   ],
-  "last_updated": "2026-12-02T11:36:00.815268"
+  "last_updated": "2026-12-03T15:37:52.847688"
 }
